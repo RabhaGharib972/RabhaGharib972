@@ -2,14 +2,15 @@
 
 Data Engineer | Data Warehousing | Big Data & Analytics
 
-I'm a Data Engineer passionate about designing and building reliable, scalable data solutions that transform raw data into meaningful business insights.
+I'm a Data Engineer specializing in building end-to-end data solutions, with a strong foundation in data warehousing, data integration, and large-scale data processing.
 
-My work focuses on building end-to-end data engineering workflows, including data ingestion, ETL/ELT pipelines, data transformation, data warehousing, and dimensional modeling. I enjoy working with complex datasets, designing efficient data architectures, and ensuring data quality, consistency, and reliability.
+My expertise spans designing and implementing ETL/ELT pipelines, developing data warehouse architectures, transforming complex datasets, and building dimensional data models using Star Schema. I focus on delivering reliable, well-structured, and efficient data solutions that support business intelligence and data-driven decision-making.
 
-I have hands-on experience working with relational databases, data integration tools, and analytical data models, with a strong focus on building structured data platforms using SQL, Python, PostgreSQL, SQL Server, SSIS, and dbt.
+I have hands-on experience with SQL, Python, PostgreSQL, SQL Server, SSIS, SSAS, Power BI, and dbt, working across different stages of the data engineering lifecycle, from data extraction and integration to transformation, modeling, and analytical reporting.
 
-I'm continuously expanding my knowledge of modern data engineering technologies, including Apache Spark, Kafka, Airflow, Hadoop, and AWS, with a particular interest in distributed data processing, cloud-based data platforms, and scalable analytics architectures.
+My technical background also includes the Big Data ecosystem, covering technologies such as Apache Hadoop, Spark, Kafka, and Airflow, alongside cloud technologies and AWS.
 
+I'm driven by solving complex data challenges, designing scalable data architectures, and building robust data platforms that turn raw data into reliable, actionable insights.
 My goal is to build robust data infrastructures that make data accessible, trustworthy, and valuable for both business intelligence and advanced analytics.
 
 ---
